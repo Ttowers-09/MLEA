@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+LinearRegression,0.33102218700475433,0.37909671730833167,0.6652887739302663,0.33102218700475433

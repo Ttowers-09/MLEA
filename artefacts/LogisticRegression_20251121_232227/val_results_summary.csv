@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+LogisticRegression,0.8652931854199684,0.8597947978591426

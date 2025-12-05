@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+XGBoost,0.945919175911252,0.9449733880444893,0.9445907150318391,0.945919175911252

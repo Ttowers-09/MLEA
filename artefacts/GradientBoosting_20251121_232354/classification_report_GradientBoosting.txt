@@ -1,0 +1,14 @@
+Classification report - GradientBoosting
+
+              precision    recall  f1-score   support
+
+  Downstairs       0.74      0.70      0.72       121
+     Jogging       0.96      0.98      0.97       390
+     Sitting       0.98      0.98      0.98        64
+    Standing       0.98      1.00      0.99        56
+    Upstairs       0.80      0.73      0.76       140
+     Walking       0.94      0.96      0.95       491
+
+    accuracy                           0.92      1262
+   macro avg       0.90      0.89      0.90      1262
+weighted avg       0.91      0.92      0.92      1262

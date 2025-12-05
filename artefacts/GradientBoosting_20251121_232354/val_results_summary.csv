@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+GradientBoosting,0.9167987321711569,0.9152978481647227

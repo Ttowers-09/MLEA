@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+XGBoost,0.9286846275752774,0.9279256713444002

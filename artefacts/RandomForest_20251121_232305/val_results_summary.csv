@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+RandomForest,0.919175911251981,0.9160954605154213

@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+KNN,0.9088748019017433,0.9040115611103248

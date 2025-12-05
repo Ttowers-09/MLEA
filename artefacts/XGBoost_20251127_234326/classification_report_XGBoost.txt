@@ -1,0 +1,14 @@
+Classification report - XGBoost
+
+              precision    recall  f1-score   support
+
+  Downstairs       0.75      0.74      0.74       121
+     Jogging       0.98      0.98      0.98       390
+     Sitting       0.98      0.98      0.98        64
+    Standing       1.00      1.00      1.00        56
+    Upstairs       0.80      0.79      0.79       140
+     Walking       0.96      0.97      0.96       491
+
+    accuracy                           0.93      1262
+   macro avg       0.91      0.91      0.91      1262
+weighted avg       0.93      0.93      0.93      1262

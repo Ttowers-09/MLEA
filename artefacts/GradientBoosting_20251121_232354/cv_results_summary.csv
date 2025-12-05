@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+GradientBoosting,0.9364104595879557,0.9350904383051583,0.9345045494431401,0.9364104595879557

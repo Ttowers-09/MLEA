@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+RandomForest,0.938391442155309,0.9364909007618717,0.9362710662398679,0.938391442155309

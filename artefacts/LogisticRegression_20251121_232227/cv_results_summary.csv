@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+LogisticRegression,0.873217115689382,0.8667658764765427,0.8652938273516421,0.873217115689382

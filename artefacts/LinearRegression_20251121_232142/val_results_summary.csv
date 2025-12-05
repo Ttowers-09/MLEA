@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+LinearRegression,0.3264659270998415,0.3702068981979286

@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+SVC,0.9009508716323297,0.8945239866208424,0.8952704158059694,0.9009508716323297

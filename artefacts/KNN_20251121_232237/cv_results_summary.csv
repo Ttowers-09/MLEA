@@ -1,0 +1,2 @@
+model,cv_accuracy,cv_f1_weighted,cv_precision_weighted,cv_recall_weighted
+KNN,0.9243264659270999,0.920319219044307,0.921405580611997,0.9243264659270999

@@ -1,0 +1,2 @@
+model,val_accuracy,val_f1_weighted
+SVC,0.8835182250396196,0.8756973041615513

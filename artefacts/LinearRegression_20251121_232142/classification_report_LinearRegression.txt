@@ -1,0 +1,14 @@
+Classification report - LinearRegression
+
+              precision    recall  f1-score   support
+
+  Downstairs       0.01      0.01      0.01       121
+     Jogging       0.89      0.38      0.53       390
+     Sitting       0.16      0.56      0.25        64
+    Standing       0.18      0.98      0.31        56
+    Upstairs       0.12      0.31      0.17       140
+     Walking       0.93      0.26      0.41       491
+
+    accuracy                           0.33      1262
+   macro avg       0.38      0.42      0.28      1262
+weighted avg       0.67      0.33      0.37      1262

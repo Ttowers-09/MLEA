@@ -1,0 +1,14 @@
+Classification report - RandomForest
+
+              precision    recall  f1-score   support
+
+  Downstairs       0.80      0.64      0.71       121
+     Jogging       0.96      0.98      0.97       390
+     Sitting       1.00      0.98      0.99        64
+    Standing       1.00      1.00      1.00        56
+    Upstairs       0.81      0.75      0.78       140
+     Walking       0.92      0.97      0.95       491
+
+    accuracy                           0.92      1262
+   macro avg       0.91      0.89      0.90      1262
+weighted avg       0.92      0.92      0.92      1262
